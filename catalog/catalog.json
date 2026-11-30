@@ -1,0 +1,298 @@
+{
+  "format": "exple-catalog",
+  "formatVersion": 1,
+  "games": [
+    {
+      "id": "omega-war",
+      "name": "Omega War: Unthinkable",
+      "tagline": "Tactical and operational strategy in an alternate 1946 war.",
+      "developer": "EXPLe",
+      "genre": "Strategy",
+      "accent": "#d8a23a",
+      "platforms": [
+        "win32-x64",
+        "darwin-arm64"
+      ],
+      "art": {
+        "icon": "art/omega-war-icon.png",
+        "logo": "art/omega-war-logo.png",
+        "hero": null
+      },
+      "defaultChannel": "playtest",
+      "defaultDisplayMode": "fullscreen",
+      "channels": {
+        "playtest": {
+          "label": "Playtest",
+          "url": "https://github.com/GeorgeQLe/omega-war-unthinkable-downloads/releases/download/omega-war-channel-playtest/omega-war.playtest.json",
+          "urls": {
+            "darwin-arm64": "https://github.com/GeorgeQLe/omega-war-unthinkable-downloads/releases/download/omega-war-channel-playtest/omega-war.playtest.darwin-arm64.json"
+          }
+        }
+      }
+    },
+    {
+      "id": "daisenjutsu",
+      "name": "Daisenjutsu",
+      "tagline": "Hex-based modern armored warfare: 1991 operations and the Revival campaigns.",
+      "developer": "EXPLe",
+      "genre": "Strategy",
+      "accent": "#e4c46a",
+      "platforms": [
+        "win32-x64"
+      ],
+      "art": {
+        "icon": "art/daisenjutsu-icon.png",
+        "logo": "art/daisenjutsu-logo.png",
+        "hero": null
+      },
+      "defaultChannel": "playtest",
+      "defaultDisplayMode": "maximized",
+      "channels": {
+        "playtest": {
+          "label": "Playtest",
+          "url": "https://github.com/GeorgeQLe/daisenjutsu-downloads/releases/download/daisenjutsu-channel-playtest/daisenjutsu.playtest.json"
+        }
+      }
+    },
+    {
+      "id": "hawgs-over-cuba",
+      "name": "Omega War: Hawgs over Cuba",
+      "tagline": "Fourteen days, one squadron, no flag on the tail: air support over the Bay of Pigs, April 1961.",
+      "developer": "EXPLe",
+      "genre": "Strategy",
+      "accent": "#ffd24a",
+      "platforms": [
+        "win32-x64"
+      ],
+      "art": {
+        "icon": "art/hawgs-over-cuba-icon.png",
+        "logo": "art/hawgs-over-cuba-logo.png",
+        "hero": null
+      },
+      "defaultChannel": "playtest",
+      "defaultDisplayMode": "fullscreen",
+      "channels": {
+        "playtest": {
+          "label": "Playtest",
+          "url": "https://github.com/GeorgeQLe/hawgs-over-cuba-downloads/releases/download/hawgs-over-cuba-channel-playtest/hawgs-over-cuba.playtest.json"
+        }
+      }
+    },
+    {
+      "id": "hawgs-over-arctic",
+      "name": "Omega War: HAWGS over the Arctic",
+      "tagline": "Real-time strategy over the Canadian Arctic, 1978: command a flying aircraft carrier and land troops from its airborne troop carrier.",
+      "developer": "EXPLe",
+      "genre": "Strategy",
+      "accent": "#9fd3ff",
+      "platforms": [
+        "win32-x64"
+      ],
+      "art": {
+        "icon": "art/hawgs-over-arctic-icon.png",
+        "logo": "art/hawgs-over-arctic-logo.png",
+        "hero": null
+      },
+      "defaultChannel": "playtest",
+      "defaultDisplayMode": "fullscreen",
+      "channels": {
+        "playtest": {
+          "label": "Playtest",
+          "url": "https://github.com/GeorgeQLe/hawgs-over-arctic-downloads/releases/download/hawgs-over-arctic-channel-playtest/hawgs-over-arctic.playtest.json"
+        }
+      }
+    },
+    {
+      "id": "heat-lamp-tycoon",
+      "name": "Heat Lamp Tycoon",
+      "tagline": "Rebuild Mom's Vietnamese buffet on Bolsa Avenue, one lunch rush at a time.",
+      "developer": "EXPLe",
+      "genre": "Simulation",
+      "accent": "#f2c14e",
+      "platforms": [
+        "win32-x64"
+      ],
+      "art": {
+        "icon": "art/heat-lamp-tycoon-icon.png",
+        "logo": "art/heat-lamp-tycoon-logo.png",
+        "hero": null
+      },
+      "defaultChannel": "playtest",
+      "defaultDisplayMode": "maximized",
+      "channels": {
+        "playtest": {
+          "label": "Playtest",
+          "url": "https://github.com/GeorgeQLe/heat-lamp-tycoon-downloads/releases/download/heat-lamp-tycoon-channel-playtest/heat-lamp-tycoon.playtest.json"
+        }
+      }
+    },
+    {
+      "id": "heat-lamp-idle",
+      "name": "Heat Lamp Idle",
+      "tagline": "Keep Aunt Mae's Golden Ladle buffet cooking, even while you're away.",
+      "developer": "EXPLe",
+      "genre": "Simulation",
+      "accent": "#5b4fd6",
+      "platforms": [
+        "win32-x64"
+      ],
+      "art": {
+        "icon": "art/heat-lamp-idle-icon.png",
+        "logo": "art/heat-lamp-idle-logo.png",
+        "hero": null
+      },
+      "defaultChannel": "playtest",
+      "defaultDisplayMode": "maximized",
+      "channels": {
+        "playtest": {
+          "label": "Playtest",
+          "url": "https://github.com/GeorgeQLe/heat-lamp-idle-downloads/releases/download/heat-lamp-idle-channel-playtest/heat-lamp-idle.playtest.json"
+        }
+      }
+    },
+    {
+      "id": "three-k-stars",
+      "name": "3K Stars: Crossed Lovers",
+      "tagline": "Real-time strategy on the imperial frontier: two houses, one corridor.",
+      "developer": "EXPLe",
+      "genre": "Strategy",
+      "accent": "#cdb98a",
+      "platforms": [
+        "win32-x64"
+      ],
+      "art": {
+        "icon": "art/three-k-stars-icon.png",
+        "logo": "art/three-k-stars-logo.png",
+        "hero": null
+      },
+      "defaultChannel": "playtest",
+      "defaultDisplayMode": "fullscreen",
+      "channels": {
+        "playtest": {
+          "label": "Playtest",
+          "url": "https://github.com/GeorgeQLe/three-k-stars-downloads/releases/download/three-k-stars-channel-playtest/three-k-stars.playtest.json"
+        }
+      }
+    },
+    {
+      "id": "hand-receipt-atropia",
+      "name": "Hand Receipt: Atropia",
+      "tagline": "You signed for it. Run a battalion's property book through deployment and war.",
+      "developer": "EXPLe",
+      "genre": "Simulation",
+      "accent": "#c4ad85",
+      "platforms": [
+        "win32-x64"
+      ],
+      "art": {
+        "icon": "art/hand-receipt-atropia-icon.png",
+        "logo": "art/hand-receipt-atropia-logo.png",
+        "hero": null
+      },
+      "defaultChannel": "playtest",
+      "defaultDisplayMode": "maximized",
+      "channels": {
+        "playtest": {
+          "label": "Playtest",
+          "url": "https://github.com/GeorgeQLe/hand-receipt-atropia-downloads/releases/download/hand-receipt-atropia-channel-playtest/hand-receipt-atropia.playtest.json"
+        }
+      }
+    },
+    {
+      "id": "spacer-broadside",
+      "name": "Spacer: Broadside",
+      "tagline": "Command a Navy warship against Belt pirates. Guns or armor: every second, you choose.",
+      "developer": "EXPLe",
+      "genre": "Action",
+      "accent": "#e8a33d",
+      "platforms": [
+        "win32-x64"
+      ],
+      "art": {
+        "icon": "art/spacer-broadside-icon.png",
+        "logo": "art/spacer-broadside-logo.png",
+        "hero": null
+      },
+      "defaultChannel": "playtest",
+      "defaultDisplayMode": "fullscreen",
+      "channels": {
+        "playtest": {
+          "label": "Playtest",
+          "url": "https://github.com/GeorgeQLe/spacer-broadside-downloads/releases/download/spacer-broadside-channel-playtest/spacer-broadside.playtest.json"
+        }
+      }
+    },
+    {
+      "id": "critical-shot-metro",
+      "name": "Critical Shot: Metro",
+      "tagline": "Lead a city SWAT team into a dark house on a barricade call. Every shot is judged on what you knew.",
+      "developer": "EXPLe",
+      "genre": "Tactics",
+      "accent": "#e7b75a",
+      "platforms": [
+        "win32-x64"
+      ],
+      "art": {
+        "icon": "art/critical-shot-metro-icon.png",
+        "logo": "art/critical-shot-metro-logo.png",
+        "hero": null
+      },
+      "defaultChannel": "playtest",
+      "defaultDisplayMode": "fullscreen",
+      "channels": {
+        "playtest": {
+          "label": "Playtest",
+          "url": "https://github.com/GeorgeQLe/critical-shot-metro-downloads/releases/download/critical-shot-metro-channel-playtest/critical-shot-metro.playtest.json"
+        }
+      }
+    },
+    {
+      "id": "critical-shot-lights-out",
+      "name": "Critical Shot: Lights Out",
+      "tagline": "The power is cut. Lead a three-operator team through a dark building, positively identify every target, and bring the hostage home.",
+      "developer": "EXPLe",
+      "genre": "Tactics",
+      "accent": "#c9b46a",
+      "platforms": [
+        "win32-x64"
+      ],
+      "art": {
+        "icon": "art/critical-shot-lights-out-icon.png",
+        "logo": "art/critical-shot-lights-out-logo.png",
+        "hero": null
+      },
+      "defaultChannel": "playtest",
+      "defaultDisplayMode": "fullscreen",
+      "channels": {
+        "playtest": {
+          "label": "Playtest",
+          "url": "https://github.com/GeorgeQLe/critical-shot-lights-out-downloads/releases/download/critical-shot-lights-out-channel-playtest/critical-shot-lights-out.playtest.json"
+        }
+      }
+    },
+    {
+      "id": "combothrone-supremacy",
+      "name": "ComboThrone: Supremacy",
+      "tagline": "Four houses, one throne. Buy at the Campfire, set your formation, and outlast the table.",
+      "developer": "EXPLe",
+      "genre": "Strategy",
+      "accent": "#d9a441",
+      "platforms": [
+        "win32-x64"
+      ],
+      "art": {
+        "icon": "art/combothrone-supremacy-icon.png",
+        "logo": "art/combothrone-supremacy-logo.png",
+        "hero": null
+      },
+      "defaultChannel": "playtest",
+      "defaultDisplayMode": "maximized",
+      "channels": {
+        "playtest": {
+          "label": "Playtest",
+          "url": "https://github.com/GeorgeQLe/combothrone-supremacy-downloads/releases/download/combothrone-supremacy-channel-playtest/combothrone-supremacy.playtest.json"
+        }
+      }
+    }
+  ]
+}
