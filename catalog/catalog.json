@@ -5,6 +5,7 @@
     {
       "id": "omega-war",
       "name": "Omega War: Unthinkable",
+      "franchise": "Omega War",
       "tagline": "Tactical and operational strategy in an alternate 1946 war.",
       "developer": "EXPLe",
       "genre": "Strategy",
@@ -33,6 +34,7 @@
     {
       "id": "daisenjutsu",
       "name": "Daisenjutsu",
+      "franchise": "Daisenjutsu",
       "tagline": "Hex-based modern armored warfare: 1991 operations and the Revival campaigns.",
       "developer": "EXPLe",
       "genre": "Strategy",
@@ -56,7 +58,9 @@
     },
     {
       "id": "hawgs-over-cuba",
-      "name": "Omega War: Hawgs over Cuba",
+      "name": "Omega War: HAWGS over Cuba",
+      "franchise": "Omega War",
+      "brand": "HAWGS over",
       "tagline": "Fourteen days, one squadron, no flag on the tail: air support over the Bay of Pigs, April 1961.",
       "developer": "EXPLe",
       "genre": "Strategy",
@@ -81,6 +85,8 @@
     {
       "id": "hawgs-over-arctic",
       "name": "Omega War: HAWGS over the Arctic",
+      "franchise": "Omega War",
+      "brand": "HAWGS over",
       "tagline": "Real-time strategy over the Canadian Arctic, 1978: command a flying aircraft carrier and land troops from its airborne troop carrier.",
       "developer": "EXPLe",
       "genre": "Strategy",
@@ -105,6 +111,7 @@
     {
       "id": "heat-lamp-tycoon",
       "name": "Heat Lamp Tycoon",
+      "franchise": "Heat Lamp",
       "tagline": "Rebuild Mom's Vietnamese buffet on Bolsa Avenue, one lunch rush at a time.",
       "developer": "EXPLe",
       "genre": "Simulation",
@@ -129,6 +136,7 @@
     {
       "id": "heat-lamp-idle",
       "name": "Heat Lamp Idle",
+      "franchise": "Heat Lamp",
       "tagline": "Keep Aunt Mae's Golden Ladle buffet cooking, even while you're away.",
       "developer": "EXPLe",
       "genre": "Simulation",
@@ -153,6 +161,7 @@
     {
       "id": "three-k-stars",
       "name": "3K Stars: Crossed Lovers",
+      "franchise": "3K Stars",
       "tagline": "Real-time strategy on the imperial frontier: two houses, one corridor.",
       "developer": "EXPLe",
       "genre": "Strategy",
@@ -177,6 +186,7 @@
     {
       "id": "hand-receipt-atropia",
       "name": "Hand Receipt: Atropia",
+      "franchise": "Hand Receipt",
       "tagline": "You signed for it. Run a battalion's property book through deployment and war.",
       "developer": "EXPLe",
       "genre": "Simulation",
@@ -201,6 +211,7 @@
     {
       "id": "spacer-broadside",
       "name": "Spacer: Broadside",
+      "franchise": "Spacer",
       "tagline": "Command a Navy warship against Belt pirates. Guns or armor: every second, you choose.",
       "developer": "EXPLe",
       "genre": "Action",
@@ -225,6 +236,7 @@
     {
       "id": "critical-shot-metro",
       "name": "Critical Shot: Metro",
+      "franchise": "Critical Shot",
       "tagline": "Lead a city SWAT team into a dark house on a barricade call. Every shot is judged on what you knew.",
       "developer": "EXPLe",
       "genre": "Tactics",
@@ -249,6 +261,7 @@
     {
       "id": "critical-shot-lights-out",
       "name": "Critical Shot: Lights Out",
+      "franchise": "Critical Shot",
       "tagline": "The power is cut. Lead a three-operator team through a dark building, positively identify every target, and bring the hostage home.",
       "developer": "EXPLe",
       "genre": "Tactics",
@@ -273,6 +286,7 @@
     {
       "id": "combothrone-supremacy",
       "name": "ComboThrone: Supremacy",
+      "franchise": "ComboThrone",
       "tagline": "Four houses, one throne. Buy at the Campfire, set your formation, and outlast the table.",
       "developer": "EXPLe",
       "genre": "Strategy",
