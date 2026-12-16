@@ -307,6 +307,231 @@
           "url": "https://github.com/GeorgeQLe/combothrone-supremacy-downloads/releases/download/combothrone-supremacy-channel-playtest/combothrone-supremacy.playtest.json"
         }
       }
+    },
+    {
+      "id": "banh-mi-rush",
+      "name": "Bánh Mì Rush",
+      "franchise": "Rush",
+      "tagline": "Build every bánh mì by hand before Bà Nội's Little Saigon customers walk out.",
+      "developer": "EXPLe",
+      "genre": "Cooking",
+      "accent": "#B9583A",
+      "platforms": [
+        "win32-x64"
+      ],
+      "art": {
+        "icon": "art/banh-mi-rush-icon.png",
+        "logo": "art/banh-mi-rush-logo.png",
+        "hero": null
+      },
+      "defaultChannel": "playtest",
+      "defaultDisplayMode": "maximized",
+      "channels": {
+        "playtest": {
+          "label": "Playtest",
+          "url": "https://github.com/GeorgeQLe/banh-mi-rush-downloads/releases/download/banh-mi-rush-channel-playtest/banh-mi-rush.playtest.json"
+        }
+      }
+    },
+    {
+      "id": "pho-rush",
+      "name": "Phở Rush",
+      "franchise": "Rush",
+      "tagline": "Build every bowl of phở by hand before Bà Nội's Little Saigon customers walk out.",
+      "developer": "EXPLe",
+      "genre": "Cooking",
+      "accent": "#B04A33",
+      "platforms": [
+        "win32-x64"
+      ],
+      "art": {
+        "icon": "art/pho-rush-icon.png",
+        "logo": "art/pho-rush-logo.png",
+        "hero": null
+      },
+      "defaultChannel": "playtest",
+      "defaultDisplayMode": "maximized",
+      "channels": {
+        "playtest": {
+          "label": "Playtest",
+          "url": "https://github.com/GeorgeQLe/pho-rush-downloads/releases/download/pho-rush-channel-playtest/pho-rush.playtest.json"
+        }
+      }
+    },
+    {
+      "id": "bun-bo-hue-rush",
+      "name": "Bún Bò Huế Rush",
+      "franchise": "Rush",
+      "tagline": "Build every bowl of bún bò Huế by hand before Bà Nội's Little Saigon customers walk out.",
+      "developer": "EXPLe",
+      "genre": "Cooking",
+      "accent": "#B44A30",
+      "platforms": [
+        "win32-x64"
+      ],
+      "art": {
+        "icon": "art/bun-bo-hue-rush-icon.png",
+        "logo": "art/bun-bo-hue-rush-logo.png",
+        "hero": null
+      },
+      "defaultChannel": "playtest",
+      "defaultDisplayMode": "maximized",
+      "channels": {
+        "playtest": {
+          "label": "Playtest",
+          "url": "https://github.com/GeorgeQLe/bun-bo-hue-rush-downloads/releases/download/bun-bo-hue-rush-channel-playtest/bun-bo-hue-rush.playtest.json"
+        }
+      }
+    },
+    {
+      "id": "com-tam-rush",
+      "name": "Cơm Tấm Rush",
+      "franchise": "Rush",
+      "tagline": "Plate every cơm tấm by hand and keep the sườn from burning on the charcoal grill before Bà Nội's Little Saigon customers walk out.",
+      "developer": "EXPLe",
+      "genre": "Cooking",
+      "accent": "#B9583A",
+      "platforms": [
+        "win32-x64"
+      ],
+      "art": {
+        "icon": "art/com-tam-rush-icon.png",
+        "logo": "art/com-tam-rush-logo.png",
+        "hero": null
+      },
+      "defaultChannel": "playtest",
+      "defaultDisplayMode": "maximized",
+      "channels": {
+        "playtest": {
+          "label": "Playtest",
+          "url": "https://github.com/GeorgeQLe/com-tam-rush-downloads/releases/download/com-tam-rush-channel-playtest/com-tam-rush.playtest.json"
+        }
+      }
+    },
+    {
+      "id": "goi-cuon-rush",
+      "name": "Gỏi Cuốn Rush",
+      "franchise": "Rush",
+      "tagline": "Soak the bánh tráng and roll every gỏi cuốn by hand before Bà Nội's Little Saigon customers walk out.",
+      "developer": "EXPLe",
+      "genre": "Cooking",
+      "accent": "#BF5538",
+      "platforms": [
+        "win32-x64"
+      ],
+      "art": {
+        "icon": "art/goi-cuon-rush-icon.png",
+        "logo": "art/goi-cuon-rush-logo.png",
+        "hero": null
+      },
+      "defaultChannel": "playtest",
+      "defaultDisplayMode": "maximized",
+      "channels": {
+        "playtest": {
+          "label": "Playtest",
+          "url": "https://github.com/GeorgeQLe/goi-cuon-rush-downloads/releases/download/goi-cuon-rush-channel-playtest/goi-cuon-rush.playtest.json"
+        }
+      }
+    },
+    {
+      "id": "dim-sum-rush",
+      "name": "Dim Sum Rush",
+      "franchise": "Rush",
+      "tagline": "Load the trolley with steamer baskets to match every order card before the tables at Mah-mah's Chinatown teahouse walk out.",
+      "developer": "EXPLe",
+      "genre": "Cooking",
+      "accent": "#B5402E",
+      "platforms": [
+        "win32-x64"
+      ],
+      "art": {
+        "icon": "art/dim-sum-rush-icon.png",
+        "logo": "art/dim-sum-rush-logo.png",
+        "hero": null
+      },
+      "defaultChannel": "playtest",
+      "defaultDisplayMode": "maximized",
+      "channels": {
+        "playtest": {
+          "label": "Playtest",
+          "url": "https://github.com/GeorgeQLe/dim-sum-rush-downloads/releases/download/dim-sum-rush-channel-playtest/dim-sum-rush.playtest.json"
+        }
+      }
+    },
+    {
+      "id": "lanzhou-noodle-rush",
+      "name": "Noodle Rush",
+      "franchise": "Rush",
+      "tagline": "Pull every bowl of Lanzhou beef noodles by hand, the right thickness at the right moment, before Nainai's customers walk out.",
+      "developer": "EXPLe",
+      "genre": "Cooking",
+      "accent": "#B9583A",
+      "platforms": [
+        "win32-x64"
+      ],
+      "art": {
+        "icon": "art/lanzhou-noodle-rush-icon.png",
+        "logo": "art/lanzhou-noodle-rush-logo.png",
+        "hero": null
+      },
+      "defaultChannel": "playtest",
+      "defaultDisplayMode": "maximized",
+      "channels": {
+        "playtest": {
+          "label": "Playtest",
+          "url": "https://github.com/GeorgeQLe/lanzhou-noodle-rush-downloads/releases/download/lanzhou-noodle-rush-channel-playtest/lanzhou-noodle-rush.playtest.json"
+        }
+      }
+    },
+    {
+      "id": "xiaolongbao-rush",
+      "name": "Soup Dumpling Rush",
+      "franchise": "Rush",
+      "tagline": "Steam the baskets and set every tray by hand before Nainai's Chinatown customers walk out.",
+      "developer": "EXPLe",
+      "genre": "Cooking",
+      "accent": "#B43A2C",
+      "platforms": [
+        "win32-x64"
+      ],
+      "art": {
+        "icon": "art/xiaolongbao-rush-icon.png",
+        "logo": "art/xiaolongbao-rush-logo.png",
+        "hero": null
+      },
+      "defaultChannel": "playtest",
+      "defaultDisplayMode": "maximized",
+      "channels": {
+        "playtest": {
+          "label": "Playtest",
+          "url": "https://github.com/GeorgeQLe/xiaolongbao-rush-downloads/releases/download/xiaolongbao-rush-channel-playtest/xiaolongbao-rush.playtest.json"
+        }
+      }
+    },
+    {
+      "id": "jianbing-rush",
+      "name": "Jianbing Rush",
+      "franchise": "Rush",
+      "tagline": "Cook every jianbing side by side on Nainai's Chinatown griddle before the line walks out.",
+      "developer": "EXPLe",
+      "genre": "Cooking",
+      "accent": "#B8432D",
+      "platforms": [
+        "win32-x64"
+      ],
+      "art": {
+        "icon": "art/jianbing-rush-icon.png",
+        "logo": "art/jianbing-rush-logo.png",
+        "hero": null
+      },
+      "defaultChannel": "playtest",
+      "defaultDisplayMode": "maximized",
+      "channels": {
+        "playtest": {
+          "label": "Playtest",
+          "url": "https://github.com/GeorgeQLe/jianbing-rush-downloads/releases/download/jianbing-rush-channel-playtest/jianbing-rush.playtest.json"
+        }
+      }
     }
   ]
 }
