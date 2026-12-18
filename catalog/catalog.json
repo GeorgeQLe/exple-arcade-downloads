@@ -23,7 +23,7 @@
       "defaultDisplayMode": "fullscreen",
       "channels": {
         "playtest": {
-          "label": "Playtest",
+          "label": "Demo",
           "url": "https://github.com/GeorgeQLe/omega-war-unthinkable-downloads/releases/download/omega-war-channel-playtest/omega-war.playtest.json",
           "urls": {
             "darwin-arm64": "https://github.com/GeorgeQLe/omega-war-unthinkable-downloads/releases/download/omega-war-channel-playtest/omega-war.playtest.darwin-arm64.json"
